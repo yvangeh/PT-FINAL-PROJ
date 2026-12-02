@@ -20,7 +20,7 @@ struct AlgorithmResult {
     string name;
     vector<int> sequence;
     vector<int> movement;
-    int totalMovement;
+    int totalMovement = 0;
 };
 
 int validateInteger(string prompt, int minVal, int maxVal) {
