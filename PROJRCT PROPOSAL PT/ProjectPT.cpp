@@ -219,7 +219,7 @@ int main() {
     
     input.initialHead = validateInteger("Enter initial head position: ", input.minCylinder, input.maxCylinder);
     
-    int numRequests = validateInteger("Enter number of cylinder requests: ", 1, 1000);
+    int numRequests = validateInteger("Enter number of cylinder requests: ", 1, 1000000);
     cout << "Enter " << numRequests << " cylinder request(s):\n";
     for (int i = 0; i < numRequests; i++) {
         int cyl = validateInteger("  Request " + to_string(i+1) + ": ", input.minCylinder, input.maxCylinder);
